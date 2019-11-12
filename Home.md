@@ -1,0 +1,34 @@
+Roadmap for `voicechat-modem-dsp` development:
+
+ - [ ] Complete set of modulation modes
+   - [x] Bitstream-datastream conversions
+   - [ ] ASK
+   - [ ] FSK
+   - [ ] PSK
+   - [ ] QAM
+   - [ ] OFDM
+   - [ ] Streamable, real-time implementations of the above
+ - [ ] Error correction codes
+   - [x] Hamming (7,4)
+   - [ ] Golay (23, 12)
+   - [ ] Reed-Solomon
+   - [ ] LDPC
+   - [ ] Turbo
+ - [ ] Audio I/O
+   - [ ] One-way handshake
+     - [ ] Protocol
+     - [ ] Implementation
+   - [ ] Two-way handshake
+     - [ ] Protocol
+     - [ ] Implementation
+   - [ ] File processing
+     - [ ] .WAV files
+     - [ ] Other audio file types
+   - [ ] Audio protobuf
+ - [ ] UI
+   - [ ] CLI using Cleo
+   - [ ] GUI?
+ - [ ] Documentation site
+   - [ ] Overall manual
+   - [ ] Protocol specifications
+   - [ ] Jupyter Notebooks for mathematical derivations
