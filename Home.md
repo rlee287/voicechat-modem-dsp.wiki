@@ -2,8 +2,8 @@ Roadmap for `voicechat-modem-dsp` development:
 
  - [ ] Complete set of modulation modes
    - [x] Bitstream-datastream conversions
-   - [ ] ASK
-   - [ ] FSK
+   - [x] ASK
+   - [x] FSK
    - [ ] PSK
    - [ ] QAM
    - [ ] OFDM
@@ -14,6 +14,7 @@ Roadmap for `voicechat-modem-dsp` development:
    - [ ] Reed-Solomon
    - [ ] LDPC
    - [ ] Turbo
+   - [ ] Gray Coding (not technically an ECC but can help reduce BER at a lower level)
  - [ ] Audio I/O
    - [ ] One-way handshake
      - [ ] Protocol
