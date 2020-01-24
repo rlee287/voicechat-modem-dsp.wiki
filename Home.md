@@ -27,7 +27,7 @@ Roadmap for `voicechat-modem-dsp` development:
      - [ ] Other audio file types
    - [ ] Audio protobuf
  - [ ] UI
-   - [ ] CLI using Cleo
+   - [x] CLI using Cleo
    - [ ] GUI?
  - [ ] Documentation site
    - [ ] Overall manual
