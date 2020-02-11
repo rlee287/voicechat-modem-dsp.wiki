@@ -4,7 +4,7 @@ Roadmap for `voicechat-modem-dsp` development:
    - [x] Bitstream-datastream conversions
    - [x] ASK
    - [x] FSK
-   - [ ] PSK
+   - [x] PSK
    - [ ] QAM
    - [ ] OFDM
    - [ ] Streamable, real-time implementations of the above
@@ -22,8 +22,8 @@ Roadmap for `voicechat-modem-dsp` development:
    - [ ] Two-way handshake
      - [ ] Protocol
      - [ ] Implementation
-   - [ ] File processing
-     - [ ] .WAV files
+   - [x] File processing
+     - [x] .WAV files
      - [ ] Other audio file types
    - [ ] Audio protobuf
  - [ ] UI
