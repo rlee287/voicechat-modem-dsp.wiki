@@ -5,7 +5,7 @@ Roadmap for `voicechat-modem-dsp` development:
    - [x] ASK
    - [x] FSK
    - [x] PSK
-   - [ ] QAM
+   - [x] QAM
    - [ ] OFDM
    - [ ] Streamable, real-time implementations of the above
  - [ ] Error correction codes
